@@ -68,3 +68,7 @@ RUN service apache2 restart
 
 # Expose web server
 EXPOSE 80
+
+# Run as the non-root "vscode" user by default (matches devcontainer.json's containerUser)
+# instead of the base image's default root user.
+USER vscode
